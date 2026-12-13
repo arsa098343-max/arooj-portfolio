@@ -1,6 +1,7 @@
 import { useState } from 'react'
 
 const LINKS = {
+  whatsapp: 'https://wa.me/923126053011',
   behance: 'https://www.behance.net/aroojimran3',
   linkedin: 'https://www.linkedin.com/in/arooj-imran-5a649042b/',
   contraInvitation: 'https://contra.com/s/Mb7qRoU3-custom-invitation-card-design',
@@ -183,6 +184,7 @@ export default function App() {
             >
               Contact Me
             </a>
+            <a href={LINKS.whatsapp} target="_blank" rel="noreferrer" className="rounded-xl bg-[#25D366] px-10 py-4 text-base font-bold text-white shadow-lg transition hover:bg-[#1eb85a]">WhatsApp Me</a>
             <a
               href={LINKS.behance}
               target="_blank"
@@ -344,6 +346,7 @@ export default function App() {
             >
               Connect on LinkedIn
             </a>
+            <a href={LINKS.whatsapp} target="_blank" rel="noreferrer" className="rounded-xl bg-[#25D366] px-8 py-4 text-base font-bold text-white shadow-lg transition hover:bg-[#1eb85a]">Chat on WhatsApp</a>
           </div>
         </div>
       </section>
